@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kalkulator Sederhana</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- MENU BUTTON -->
+    <button class="menu-btn" id="menuBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- MENU -->
+    <div class="menu" id="menu">
+      <ul>
+        <li onclick="showSection('calc')">Calculator</li>
+        <li onclick="showSection('history')">history</li>
+        <li onclick="showSection('about')">About</li>
+      </ul>
+    </div>
+
+    <!-- CALCULATOR -->
+    <div class="section calculator active" id="calc">
+      <div class="display">
+        <div class="expression" id="expression"></div>
+        <div class="result" id="result">0</div>
+      </div>
+
+      <div class="buttons">
+        <button onclick="clearAll()">C</button>
+        <button onclick="del()">⌫</button>
+        <button class="operator" onclick="input('/')">÷</button>
+        <button class="operator" onclick="input('*')">×</button>
+
+        <button onclick="input('7')">7</button>
+        <button onclick="input('8')">8</button>
+        <button onclick="input('9')">9</button>
+        <button class="operator" onclick="input('-')">−</button>
+
+        <button onclick="input('4')">4</button>
+        <button onclick="input('5')">5</button>
+        <button onclick="input('6')">6</button>
+        <button class="operator" onclick="input('+')">+</button>
+
+        <button onclick="input('1')">1</button>
+        <button onclick="input('2')">2</button>
+        <button onclick="input('3')">3</button>
+        <button class="equal" onclick="calculate()">=</button>
+
+        <button class="zero" onclick="input('0')">0</button>
+        <button onclick="input('.')">.</button>
+      </div>
+    </div>
+
+    <!-- HISTORY -->
+    <div class="section history" id="history">
+      <h3>History</h3>
+      <ul id="historyList"></ul>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="section about" id="about">
+      <h3>
+        <center>About</center>
+      </h3>
+      <p>
+        Kalkulator ini adalah aplikasinsederhana yang dibuat oleh @restuuadrn_
+        menggunakan <b>HTML, CSS, dan JavaScript</b>.
+      </p>
+
+      <p style="opacity: 0.7; font-size: 15px">
+        <center>untuk sebagai latihan frontend</center>
+      </p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
